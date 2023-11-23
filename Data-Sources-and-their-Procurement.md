@@ -26,9 +26,16 @@ Apart from the above files, other data-sets were also used for additional help a
 **Protein Network from String DB**
 Information regarding protein-protein interactions can be found in the biological database and online resource STRING. The acronym "Search Tool for the Retrieval of Interacting Genes/Proteins" is represented by the name "STRING. Since, we are concerned with Gene level information in DB, this played an important role in the analysis. Here, gene of interest was input, and network of known and predicted interactions was obtained, this was important to apply random walk in the proposed approach. The data-set is downloaded from the link: https://string-db.org/cgi/download.pl
 
-Gene interaction list
+**Gene interaction list**
+This list has been created based on the file obtained from String DB and running the R code for finding out the interaction score between genes.
 
-Gene list: Cosmic Data-base
+**Gene list: Cosmic Data-base**
+In terms of somatic mutations, COSMIC data-base offers a range of information that includes the kinds of mutations, their rates in various cancer types, and relevant specifics regarding genes and samples. The COSMIC database combines two-types of data:
+
+
+To form Input to our proposed model, Gene-list is downloaded from this data-base for GRCh37
+https://cancer.sanger.ac.uk/cosmic/download
+
 
 
 
