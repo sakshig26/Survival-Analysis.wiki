@@ -30,8 +30,9 @@ Information regarding protein-protein interactions can be found in the biologica
 This list has been created based on the file obtained from String DB and running the R code for finding out the interaction score between genes.
 
 **Gene list: Cosmic Data-base**
-In terms of somatic mutations, COSMIC data-base offers a range of information that includes the kinds of mutations, their rates in various cancer types, and relevant specifics regarding genes and samples. The COSMIC database combines two-types of data:
+In terms of somatic mutations, COSMIC data-base offers a range of information that includes the kinds of mutations, their rates in various cancer types, and relevant specifics regarding genes and samples. The COSMIC database combines two-types of data: High Precision Data and Genome Wide Screen Data.
 
+<img width="391" alt="image" src="https://github.com/sakshig26/Survival-Analysis/assets/104989737/8e40c9fc-3a65-4f1e-8c19-70ec7b9b3fcf">
 
 To form Input to our proposed model, Gene-list is downloaded from this data-base for GRCh37
 https://cancer.sanger.ac.uk/cosmic/download
