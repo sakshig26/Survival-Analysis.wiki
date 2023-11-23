@@ -21,13 +21,14 @@ LUNG:https://www.cbioportal.org/study/summary?id=luad_tcga_pan_can_atlas_2018
 GBM:https://www.cbioportal.org/study/summary?id=gbm_tcga_pan_can_atlas_2018
 OV:https://www.cbioportal.org/study/summary?id=ov_tcga_pan_can_atlas_2018
 
-Apart from this,
+Apart from the above files, other data-sets were also used for additional help and complete analysis.
 
-Protein Network from String DB
-
-Gene list: Cosmic Data-base
+**Protein Network from String DB**
+Information regarding protein-protein interactions can be found in the biological database and online resource STRING. The acronym "Search Tool for the Retrieval of Interacting Genes/Proteins" is represented by the name "STRING. Since, we are concerned with Gene level information in DB, this played an important role in the analysis. Here, gene of interest was input, and network of known and predicted interactions was obtained, this was important to apply random walk in the proposed approach. The data-set is downloaded from the link: https://string-db.org/cgi/download.pl
 
 Gene interaction list
+
+Gene list: Cosmic Data-base
 
 
 
