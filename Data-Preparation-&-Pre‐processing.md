@@ -1,9 +1,10 @@
 **Data-Preparation for Random Walk Module**
  
-1. First of all Protein-Gene mapping output file was being created with the help of script, protein network was obtained from string Db that was pre-processed for invalid gene names and other messy information to create the final gene-gene interaction file with score.
-1. Merge all three csv in each data-set to prepare final data-set.
-1. Grouping all the genes that are mutated corresponding to unique patient ids to form seed for the random walk code. 
-1. Calculate unique mutation score (Sg values) with the help of following algorithm.
+First of all Protein-Gene mapping output file was being created with the help of script, protein network was obtained from string Db that was pre-processed for invalid gene names and other messy information to create the final gene-gene interaction file with score.
+Merge all three csv in each data-set to prepare final data-set.
+Grouping all the genes that are mutated corresponding to unique patient ids to form seed for the random walk code. 
+Calculate unique mutation score (Sg values) with the help of following algorithm.
+
 **Pseudo Algorithm:**
 * For each x in gene list
    start
