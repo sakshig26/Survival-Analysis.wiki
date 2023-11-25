@@ -1,9 +1,9 @@
 **Data-Preparation for Random Walk Module**
  
-First of all Protein-Gene mapping output file was being created with the help of script, protein network was obtained from string Db that was pre-processed for invalid gene names and other messy information to create the final gene-gene interaction file with score.
-Merge all three csv in each data-set to prepare final data-set.
-Grouping all the genes that are mutated corresponding to unique patient ids to form seed for the random walk code. 
-Calculate unique mutation score (Sg values) with the help of following algorithm.
+1. First of all Protein-Gene mapping output file was being created with the help of script, protein network was obtained from string Db that was pre-processed for invalid gene names and other messy information to create the final gene-gene interaction file with score.
+2. Merge all three csv in each data-set to prepare final data-set.
+3. Grouping all the genes that are mutated corresponding to unique patient ids to form seed for the random walk code. 
+4. Calculate unique mutation score (Sg values) with the help of following algorithm.
 
 **Pseudo Algorithm:**
 * For each x in gene list
@@ -15,9 +15,9 @@ Calculate unique mutation score (Sg values) with the help of following algorithm
    end
 * Reiterate for another gene in list
 
-1. List of genes mutated for each patient known as seed is obtained and unique mutation score list obtained for each mutated gene from the above algorithm are the two Inputs given to the Random walk module.
+5. List of genes mutated for each patient known as seed is obtained and unique mutation score list obtained for each mutated gene from the above algorithm are the two Inputs given to the Random walk module.
 
-1. Once, Random walk is ran, Entire data matrix of unique RWR score for each patient and for each gene is created that is further used to create following matrices that also add up for Input:
+6. Once, Random walk is ran, Entire data matrix of unique RWR score for each patient and for each gene is created that is further used to create following matrices that also add up for Input:
 
 1. Training Data matrix.
 1. Test Data Matrix.
