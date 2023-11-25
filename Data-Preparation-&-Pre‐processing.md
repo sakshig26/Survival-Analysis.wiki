@@ -5,18 +5,14 @@
 1. Grouping all the genes that are mutated corresponding to unique patient ids to form seed for the random walk code. 
 1. Calculate unique mutation score (Sg values) with the help of following algorithm.
 **Pseudo Algorithm:**
-1. For each x in gene list
-start
- 2. search x in mutated genes list[y], where y belongs list of unique patients
-
- 3. if x is in mutated genes list[y]
-
- 4. calculate length of mutated genes list[y]
-
- 5. calculate sg score/length of mutated genes list[y]
- 
- end
-6. Reiterate for another gene in list
+* For each x in gene list
+* start
+*  search x in mutated genes list[y], where y belongs list of unique patients
+* if x is in mutated genes list[y]
+* calculate length of mutated genes list[y]
+* calculate sg score/length of mutated genes list[y]
+*  end
+* Reiterate for another gene in list
 
 1. Seed and unique mutation score list obtained for each mutated gene in the data-set are the two Inputs given to the Random walk module.
 
