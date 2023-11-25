@@ -45,8 +45,7 @@ The matrix initialized at step 1 is now populated for each patient and each gene
 9. Finally the above file is split into train, test, validation in the ration of 70%,20% and 10% and csv's are obtained.
 10. To the above csv's, clinical information is appended. Below is the snippet for the same:
 
-![image](https://github.com/sakshig26/Survival-Analysis/assets/104989737/557eec95-5425-4a89-8b3d-275750175789)
-
+![image](https://github.com/sakshig26/Survival-Analysis/assets/104989737/67a88bbb-fc5d-4178-a199-e77a07b7ea5e)
 
 
 
