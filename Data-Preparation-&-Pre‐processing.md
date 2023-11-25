@@ -1,45 +1,22 @@
 **Data-Preparation for Random Walk Module**
  
-1. First of all Protein-Gene mapping output file was being created with the help of script, protein network was obtained from string db that was pre-processed for invalid gene names and other messy information to create the final gene-gene interaction file with score.
+1. First of all Protein-Gene mapping output file was being created with the help of script, protein network was obtained from string Db that was pre-processed for invalid gene names and other messy information to create the final gene-gene interaction file with score.
 1. Merge all three csv in each data-set to prepare final data-set.
 1. Grouping all the genes that are mutated corresponding to unique patient ids to form seed for the random walk code. 
 1. Calculate unique mutation score (Sg values) with the help of following algorithm.
 **Pseudo Algorithm:**
 * For each x in gene list
-* start
+   start
 *  search x in mutated genes list[y], where y belongs list of unique patients
 * if x is in mutated genes list[y]
 * calculate length of mutated genes list[y]
 * calculate sg score/length of mutated genes list[y]
-*  end
+   end
 * Reiterate for another gene in list
 
-1. Seed and unique mutation score list obtained for each mutated gene in the data-set are the two Inputs given to the Random walk module.
+* List of genes mutated for each patient known as seed is obtained and unique mutation score list obtained for each mutated gene from the above algorithm are the two Inputs given to the Random walk module.
 
-Step11: Calculate median value and put for threshold.
-
-Step12: Survival Analysis code
-I/P- Threshold value from Python code
-Kapler meyrs plots
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-To this architecture, following Inputs are provided:
-
-Entire data matrix of unique RWR score for each patient and for each gene. This matrix is used to create following matrices that also add up for Input:
+Once, Random walk is ran, Entire data matrix of unique RWR score for each patient and for each gene is created that is further used to create following matrices that also add up for Input:
 
 1. Training Data matrix.
 1. Test Data Matrix.
