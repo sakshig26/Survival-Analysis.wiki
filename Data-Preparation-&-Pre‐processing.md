@@ -19,7 +19,7 @@ Once matrix is created, Random walk code is run to find out the unique score of 
 ![image](https://github.com/sakshig26/Survival-Analysis/assets/104989737/5eaf0a05-5cc6-49b5-b291-bf5c9080b021)
 
 **3. Final RWR matrix**
-The matrix initialized at step 1 is now populated for each patient and each gene that is mutated as well as contained in the cosmic gene list and the final output looks like this:
+The matrix initialized at step 1 is now populated for each patient and each gene that is mutated as well as contained in the cosmic gene list and the final output looks like below where :
 ![image](https://github.com/sakshig26/Survival-Analysis/assets/104989737/797f4504-323b-475e-b092-04e06735e407)
 
 
