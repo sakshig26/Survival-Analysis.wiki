@@ -14,9 +14,9 @@
    end
 * Reiterate for another gene in list
 
-* List of genes mutated for each patient known as seed is obtained and unique mutation score list obtained for each mutated gene from the above algorithm are the two Inputs given to the Random walk module.
+1. List of genes mutated for each patient known as seed is obtained and unique mutation score list obtained for each mutated gene from the above algorithm are the two Inputs given to the Random walk module.
 
-Once, Random walk is ran, Entire data matrix of unique RWR score for each patient and for each gene is created that is further used to create following matrices that also add up for Input:
+1. Once, Random walk is ran, Entire data matrix of unique RWR score for each patient and for each gene is created that is further used to create following matrices that also add up for Input:
 
 1. Training Data matrix.
 1. Test Data Matrix.
