@@ -42,6 +42,10 @@ The matrix initialized at step 1 is now populated for each patient and each gene
 7. The above file obtained contained few columns that completely turned to be blank that indicates the absence of the gene in the mutated gene list of the all the patient, hence completely drop-off.
 8. For some of the columns, few matrix cells are blank that signifies that a corresponding gene is not mutated in a patient so it's RWR score is obtained by the average of the RWR score of the column.
 
+9. Finally the above file is split into train, test, validation in the ration of 70%,20% and 10% and csv's are obtained.
+10. To the above csv's, clinical information is appended.
+
+
 
 
 
