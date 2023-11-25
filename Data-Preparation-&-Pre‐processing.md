@@ -43,9 +43,15 @@ The matrix initialized at step 1 is now populated for each patient and each gene
 8. For some of the columns, few matrix cells are blank that signifies that a corresponding gene is not mutated in a patient so it's RWR score is obtained by the average of the RWR score of the column.
 
 9. Finally the above file is split into train, test, validation in the ration of 70%,20% and 10% and csv's are obtained.
-10. To the above csv's, clinical information is appended. Below is the snippet for the same:
+10. To the above csv's, clinical information is appended. Records where either of Age, OS Months, OS status.MSI ,TMB is missing are dropped off.
+ Below is the snippet for the same:
 
 ![image](https://github.com/sakshig26/Survival-Analysis/assets/104989737/67a88bbb-fc5d-4178-a199-e77a07b7ea5e)
+
+11.These files are fed into the proposed model and prognostic Index file is obtained that is given to the Survival analysis module for studying survivability.
+![image](https://github.com/sakshig26/Survival-Analysis/assets/104989737/2d05cad7-3dee-4c35-8543-c6cd85e25201)
+
+
 
 
 
