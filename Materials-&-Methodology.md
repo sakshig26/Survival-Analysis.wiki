@@ -1,1 +1,1 @@
-gg
+In this work, proposed methodology has lots of novelty in terms of type of data that is being dealt, gene random walk score data for each gene and for each unique patient that is fed into the deep neural network as well as inclusion of the clinical information like Age, Tumor mutation burden, MSI sensor score. 
