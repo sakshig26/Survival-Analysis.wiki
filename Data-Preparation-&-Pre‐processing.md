@@ -39,7 +39,10 @@ Once matrix is created, Random walk code is run to find out the unique score of 
 The matrix initialized at step 1 is now populated for each patient and each gene that is mutated as well as contained in the cosmic gene list and the final output looks like below where :
 ![image](https://github.com/sakshig26/Survival-Analysis/assets/104989737/797f4504-323b-475e-b092-04e06735e407)
 
-7. The above file obtained contains 
+7. The above file obtained contained few columns that completely turned to be blank that indicates the absence of the gene in the mutated gene list of the all the patient, hence completely drop-off.
+8. For some of the columns, few matrix cells are blank that signifies that a corresponding gene is not mutated in a patient so it's RWR score is obtained by the average of the RWR score of the column.
+
+
 
 
 
