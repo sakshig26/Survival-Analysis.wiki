@@ -1,4 +1,4 @@
-Initial Data-Preparation
+**Data-Preparation for Random Walk Module**
  
 1. First of all Protein-Gene mapping output file was being created with the help of script, protein network was obtained from string db that was pre-processed for invalid gene names and other messy information to create the final gene-gene interaction file with score.
 1. Merge all three csv in each data-set to prepare final data-set.
@@ -18,7 +18,7 @@ start
  end
 6. Reiterate for another gene in list
 
-Step10: Output obtained from RWR code that has records as same as that of the number of records in the seed of RWR.
+1. Seed and unique mutation score list obtained for each mutated gene in the data-set are the two Inputs given to the Random walk module.
 
 Step11: Calculate median value and put for threshold.
 
