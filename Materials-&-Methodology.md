@@ -2,6 +2,8 @@ In this work, proposed methodology has lots of novelty in terms of type of data 
 
 ![proposed](https://github.com/sakshig26/Survival-Analysis/assets/104989737/a72d0271-2520-4475-b95b-fe4fdad047e5)
 
+Step 1: Data from the cbioportal
+
 
 
 
