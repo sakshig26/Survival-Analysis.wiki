@@ -18,6 +18,14 @@ Fig: Overview of proposed Methodology
 **Step 4: Random Walk Module**
 This step is very important and novel part of the proposed methodology.
 
+A path made up of a succession of random steps is described mathematically as a random walk. Every step is decided by chance, A walker begins at a certain location on a line in a one-dimensional random walk, and they have an equal chance of moving left or right. The total number of steps the walker has taken up to that point determines their position at any particular time. A walker in a two- or three-dimensional random walk has an equal chance of moving in each direction. In the proposed methodology, Random walk module takes "mutated genes list" for each patient and runs the Random walk on the regulatory gene network from string data-base and gives the relevance score of each gene with respect to the seed that is an intermediate output and looks like this.
+
+<img width="160" alt="image" src="https://github.com/sakshig26/Survival-Analysis/assets/104989737/883aaf46-f064-4090-8e38-101d085d5dc7">
+
+Fig: Snippet of intermediate output obtained
+
+Once, Random walk is ran for all for seeds, entire matrix of unique Random walk score for each gene present in the mutated gene list and for each patient is obtained.
+
 
 
 
