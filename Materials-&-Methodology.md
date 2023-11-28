@@ -15,6 +15,9 @@ Fig: Overview of proposed Methodology
 
 <img width="527" alt="image" src="https://github.com/sakshig26/Survival-Analysis/assets/104989737/572f68b1-f646-4cbe-b025-50d9a02e4bb4">
 
+**Step 4: Random Walk Module**
+This step is very important and novel part of the proposed methodology.
+
 
 
 
