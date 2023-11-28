@@ -48,7 +48,22 @@ These additional information is quite beneficial for Cox-PH model for finding ou
 
 This statistical method is employed to examine the correlation between an individual's survival time and one or more predictor variables when the proportional hazards assumption is true, the Cox Proportional-Hazards model is especially helpful because it does not make any assumptions about the survival time distribution. The Cox model makes the assumption that the hazard ratios between any two people remain constant across time, and the hazard function depicts the instantaneous failure rate at any given time. The output of this module is prognostic Index that act as input to the last model that is survival analysis.
 
+**Prognostic Index**
+A prognosis index, which can also be used to assess the risk or probability of a specific result, is a numerical summary of data from numerous prognostic factors. It is sometimes referred to as a prognostic score or prognostic model. Prognostic factors are characteristics linked to the probability of a particular event or result, like the recurrence, progression, or survival of a disease.
+
+**Detailed Architecture of Deep Neural Network Model**
+
 **Step 6:** Survival Analysis Model
+
+Using lifetime data, the Kaplan-Meier estimator is a non-parametric technique for estimating the survival function. Analyzing time-to-event data, such as the interval between a patient's occurrence of a specific event (e.g., death, relapse), is a common use in medical research and other domains. 
+
+The prognostic Index obtained from above is given to Kaplan-Meier along with time-to-event data and event type to find overall survivability of the patients. Based on threshold set for median value of PI, two groups are formed for the patients: one below and one above threshold and survival curves are obtained and p-value that signifies survival probabilities are also obtained.
+
+![Screenshot 2023-07-31 211834](https://github.com/sakshig26/Survival-Analysis/assets/104989737/12c31e10-d93b-4cb9-a36e-30ead095f9f1)
+
+Fig: An example of Survival curve obtained for two group of patients
+
+
 
 
 
