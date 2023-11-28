@@ -31,6 +31,7 @@ Once, Random walk is ran for all for seeds, entire matrix of unique Random walk 
 **Number of columns**: number of genes present in the Cosmic data-base genes list.
 
 <img width="583" alt="image" src="https://github.com/sakshig26/Survival-Analysis/assets/104989737/f73e61a3-1669-476d-823f-1ee934c42af9">
+
 Fig: Unique RWR score matrix of genes
 
 This matrix is further split into train, test and validation to prepare module for next module.
