@@ -7,7 +7,7 @@ In this work, proposed methodology has lots of novelty in terms of type of data 
 
 Fig: Overview of proposed Methodology
 
-**Step 1: **TCGA-cancer Data is downloaded and processed from the https://www.cbioportal.org/. Relevant files (sample, mutation and clinical) were merged and requirement specific data-set was being formed.
+**Step 1**: TCGA-cancer Data is downloaded and processed from the https://www.cbioportal.org/. Relevant files (sample, mutation and clinical) were merged and requirement specific data-set was being formed.
 
 **Step 2:** Exploratory data-analysis is being done on the merged data and graphs are being drawn to study information like gender, smoking history, staging information, missing values, statistics of data etc.
 
