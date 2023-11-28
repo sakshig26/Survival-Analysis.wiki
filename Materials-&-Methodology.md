@@ -1,7 +1,8 @@
-In this work, proposed methodology has lots of novelty in terms of type of data that is being dealt, random walk score data for each gene and for each unique patient that is fed into the deep neural network as well as inclusion of the clinical information like Age, Tumor mutation burden, MSI sensor score. The whole methodology is divided into two major modules:
+In this work, proposed methodology has lots of novelty in terms of type of data that is being dealt, random walk score data for each gene and for each unique patient that is fed into the deep neural network as well as inclusion of the clinical information like Age, Tumor mutation burden, MSI sensor score. The whole methodology is divided into three major modules:
 
 1. Random walk module
 1. Deep Neural Network module
+1. Survival Analysis Module
 
 ![proposed](https://github.com/sakshig26/Survival-Analysis/assets/104989737/a72d0271-2520-4475-b95b-fe4fdad047e5)
 
@@ -34,7 +35,23 @@ Fig: Unique RWR score matrix of genes
 
 This matrix is further split into train, test and validation to prepare module for next module.
 
-**Step 5 :** Data Preparation for Survival Analysis Module
+**Step 5 :** Data Preparation for Deep Neural Network module
+ To the matrices obtained above, some piece of information is appended so that it can be fed into the proposed architecture. The information include:
+1. Overall Survival Months
+1. Overall Survival Status
+1. Age
+1. TMB-Tumor Mutation Burden
+1. MSI Sensor Score
+
+These additional information is quite beneficial for Cox-PH model for finding out prognostic Index.
+
+This statistical method is employed to examine the correlation between an individual's survival time and one or more predictor variables when the proportional hazards assumption is true, the Cox Proportional-Hazards model is especially helpful because it does not make any assumptions about the survival time distribution. The Cox model makes the assumption that the hazard ratios between any two people remain constant across time, and the hazard function depicts the instantaneous failure rate at any given time.
+
+
+
+
+
+
 
 
 
