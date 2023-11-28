@@ -45,7 +45,9 @@ This matrix is further split into train, test and validation to prepare module f
 
 These additional information is quite beneficial for Cox-PH model for finding out prognostic Index.
 
-This statistical method is employed to examine the correlation between an individual's survival time and one or more predictor variables when the proportional hazards assumption is true, the Cox Proportional-Hazards model is especially helpful because it does not make any assumptions about the survival time distribution. The Cox model makes the assumption that the hazard ratios between any two people remain constant across time, and the hazard function depicts the instantaneous failure rate at any given time.
+This statistical method is employed to examine the correlation between an individual's survival time and one or more predictor variables when the proportional hazards assumption is true, the Cox Proportional-Hazards model is especially helpful because it does not make any assumptions about the survival time distribution. The Cox model makes the assumption that the hazard ratios between any two people remain constant across time, and the hazard function depicts the instantaneous failure rate at any given time. The output of this module is prognostic Index that act as input to the last model that is survival analysis.
+
+**Step 6:** Survival Analysis Model
 
 
 
