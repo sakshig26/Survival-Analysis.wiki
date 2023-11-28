@@ -28,6 +28,7 @@ Fig: Snippet of intermediate output obtained
 Once, Random walk is ran for all for seeds, entire matrix of unique Random walk score for each gene present in the mutated gene list and for each patient is obtained that has :
 
 **Number of rows** : number of unique patients
+
 **Number of columns**: number of genes present in the Cosmic data-base genes list.
 
 <img width="583" alt="image" src="https://github.com/sakshig26/Survival-Analysis/assets/104989737/f73e61a3-1669-476d-823f-1ee934c42af9">
