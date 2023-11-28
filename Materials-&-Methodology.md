@@ -7,11 +7,11 @@ In this work, proposed methodology has lots of novelty in terms of type of data 
 
 Fig: Overview of proposed Methodology
 
-Step 1: TCGA-cancer Data is downloaded and processed from the https://www.cbioportal.org/. Relevant files (sample, mutation and clinical) were merged and requirement specific data-set was being formed.
+**Step 1: **TCGA-cancer Data is downloaded and processed from the https://www.cbioportal.org/. Relevant files (sample, mutation and clinical) were merged and requirement specific data-set was being formed.
 
-Step 2: Exploratory data-analysis is being done on the merged data and graphs are being drawn to study information like gender, smoking history, staging information, missing values, statistics of data etc.
+**Step 2:** Exploratory data-analysis is being done on the merged data and graphs are being drawn to study information like gender, smoking history, staging information, missing values, statistics of data etc.
 
-Step 3: In this step, seed for Random walk module is being formed by finding out mutated genes for each unique patient. This list look below where P1,P2,P3 signifies patient id and other columns specifies genes mutated from TCGA-Data:
+**Step 3:** In this step, seed for Random walk module is being formed by finding out mutated genes for each unique patient. This list look below where P1,P2,P3 signifies patient id and other columns specifies genes mutated from TCGA-Data:
 
 <img width="527" alt="image" src="https://github.com/sakshig26/Survival-Analysis/assets/104989737/572f68b1-f646-4cbe-b025-50d9a02e4bb4">
 
