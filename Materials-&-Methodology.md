@@ -4,6 +4,7 @@ In this work, proposed methodology has lots of novelty in terms of type of data 
 1. Deep Neural Network module
 
 ![proposed](https://github.com/sakshig26/Survival-Analysis/assets/104989737/a72d0271-2520-4475-b95b-fe4fdad047e5)
+
 Fig: Overview of proposed Methodology
 
 Step 1: TCGA-cancer Data is downloaded and processed from the https://www.cbioportal.org/. Relevant files (sample, mutation and clinical) were merged and requirement specific data-set was being formed.
